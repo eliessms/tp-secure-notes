@@ -1,0 +1,7 @@
+secure-notes-back/node_modules/
+secure-notes-front/node_modules/
+secure-notes-front/front/node_modules/
+secure-notes-back/.env
+secure-notes-back/securenotes.db
+secure-notes-back/security.log
+secure-notes-back/admin_actions.log
